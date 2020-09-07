@@ -30,3 +30,29 @@ All fields are required unless noted.
 * duration: int
     * The number of ticks required to complete processing the recipe.
     * Optional: Defaults to 200 (the same as a single furnace).
+
+## Example
+
+```
+{
+  "type": "jar",
+  "fluidInput": {
+    "name": "water",
+    "amount": 1000
+  },
+  "itemInput": {
+    "name": "minecraft:stick",
+    "amount": 32
+  },
+  "fluidOutput": {
+    "name": "lava",
+    "amount": 1000
+  },
+  "itemOutput": {
+    "name": "minecraft:diamond",
+    "amount": 1
+  }
+}
+```
+
+This will turn 32 sticks and a bucket of water into a bucket of lava and a diamond.
