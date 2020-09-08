@@ -6,6 +6,7 @@ All fields are required unless noted.
 
 ```
 "name": String,
+"damage": int,
 "amount": int
 ```
 
