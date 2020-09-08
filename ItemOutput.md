@@ -14,5 +14,6 @@ All fields are required unless noted.
     * The name of the item given.
 * damage: int
     * The metadata of the item given.
+    * Optional: Defaults to 0.
 * amount: int
     * The amount of the item given.
