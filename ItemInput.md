@@ -11,5 +11,7 @@ All fields are required unless noted.
 
 * name: String `[namespace:item]`
     * The name of the item required.
+* damage: int
+    * The metadata of the item required.
 * amount: int
     * The amount of the item required.
