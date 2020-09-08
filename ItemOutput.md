@@ -9,7 +9,7 @@ All fields are required unless noted.
 "amount": int
 ```
 
-* name: String [namespace:item:metadata]
+* name: String `[namespace:item:metadata]`
     * The name of the item given.
 * amount: int
     * The amount of the item given.
